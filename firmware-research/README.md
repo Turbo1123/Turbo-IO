@@ -4,6 +4,7 @@
 
 | 底座 | 自定义研究 | 官方原版 |
 | --- | --- | --- |
+| **Strix OS 1.0.7.15** | [CROWN2 表冠、菜单、仪表盘和可重建源码](strix-1.0.7.15/README.md) · [Release](https://github.com/Turbo1123/Turbo-IO/releases/tag/strix-10715-crown2) | [原厂完整 ZIP 与恢复说明](strix-1.0.7.15/stock/README.md) |
 | **Strix OS 1.0.6.11** | [TMIG2-VIDEO-R1 源码、刷写、实测范围与已知问题](strix-1.0.6.11/README.md) | [原厂完整 ZIP 与恢复说明](strix-1.0.6.11/stock/README.md) |
 | **Strix OS 1.0.5.5 / TMG2** | [可选两/三排菜单、矢量导航运行时与NAVS3手机端](strix-1.0.5.5-tmg2/README.md)，原样刷入反馈与公开可复现构建；锁屏导航问题未闭环 | 沿用下方1.0.5.5原始ZIP |
 | **Strix OS 1.0.5.5** | [TMIG1 新底座迁移、情境英语、App 1.0.6（218）](strix-1.0.5.5/README.md)，2026-10-14 iPhone 17 Pro Max 用户实刷兼容；Dots 开发中未完成 | [官方原始 ZIP / SHA-256](strix-1.0.5.5/stock/README.md)，字节不变、未重封装 |

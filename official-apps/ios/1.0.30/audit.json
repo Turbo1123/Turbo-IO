@@ -1,0 +1,34 @@
+{
+  "version": "1.0.30",
+  "build": "523",
+  "bundleID": "com.rayneo.venus.pub",
+  "architectures": [
+    "arm64"
+  ],
+  "alreadyDecryptedInput": true,
+  "encryptedMachOImages": 0,
+  "machOImages": 105,
+  "codeSignaturesRemaining": 0,
+  "machOCodeAndDependenciesPreserved": true,
+  "sourcePreserved": true,
+  "signaturesRemoved": 105,
+  "signatureAndStoreMetadataFilesRemoved": 112,
+  "signingMetadataPlistsCleaned": 0,
+  "otherResourcesPreserved": 13335,
+  "privateSigningReferenceChecked": true,
+  "personalSigningReferenceMatches": 0,
+  "containsTurboIO": false,
+  "developerSigned": false,
+  "directlyInstallable": false,
+  "appFrameworkSHA256": "04f3045dbc033c5be5d5bf7d65dee5954f30b88af30e68a104dbb27466e9eb89",
+  "runnerSHA256": "e2b87c2ab3766807f6ddc8fcbc5b51fd0ea2578d0e949189db124a93fb210189",
+  "runnerUUID": "5a4b327e0f37344ab3bbefedf0ffaeae",
+  "archive": {
+    "name": "RayNeo_AI_1.0.30_523_decrypted_unsigned_original.ipa",
+    "bytes": 439520445,
+    "sha256": "20c562b1513e1b098c1c73aedbeb62c16b869f25eaa090836b5fa2870f69f547"
+  },
+  "zipCRCVerified": true,
+  "archiveMembersVerified": 13440,
+  "scope": "Original stock app functionality; already decrypted, code signing/store metadata removed. Not App Store byte-identical; not an app data backup. Vendor rights unchanged."
+}

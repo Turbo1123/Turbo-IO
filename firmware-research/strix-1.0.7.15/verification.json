@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "baseline": "1.0.7.15",
+  "archiveEntries": 20,
+  "unchangedPayloads": 18,
+  "apBytes": 9397832,
+  "apLimit": 9600000,
+  "apSHA256": "6ca9a275bea3835d40a6cc46efce2c4426c3f343f66667e8d7899029778d17ff",
+  "moduleSHA256": "06f153990494a821191d716c43c1a30efc4c22b43a8b87575d59ff12e4ff2b9b",
+  "archiveSHA256": "30b3d061a165f9c5c2179c01638cc89e003c05b177fcc5b27d8ae9afad1a6684",
+  "checkedEdits": 27,
+  "startupRecordsPreserved": 7,
+  "deviceIO": false,
+  "compiledARMUnits": 88,
+  "resolvedExternalBindings": 167,
+  "rebuiltArchiveMatches": true,
+  "verificationScope": "Offline build and binary audit; no hardware I/O."
+}

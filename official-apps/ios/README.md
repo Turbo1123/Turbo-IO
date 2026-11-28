@@ -4,6 +4,7 @@
 
 | 版本 | 状态与用途 | 下载 |
 | --- | --- | --- |
+| **1.0.30（523）** | 原厂已解密、已去签名，固件研究配套版本 1.0.7.15 | [说明与审计](1.0.30/README.md) · [下载](https://github.com/Turbo1123/Turbo-IO/releases/tag/strix-10715-crown2) |
 | **1.0.21（1）** | 原厂已解密、已去签名，固件研究配套版本 1.0.6.11 | [说明与审计](1.0.21/README.md) · [下载](https://github.com/Turbo1123/Turbo-IO/releases/tag/strix-10611-tmig2-video-r1) |
 | **1.0.7（230）** | 原厂砸壳、**全部代码签名已移除**；作为 [APP107 / TMG2](../../official-addon/ios107-edition/README.md) 精确匹配输入 | [版本说明与校验](1.0.7/README.md) · [Release](https://github.com/Turbo1123/Turbo-IO/releases/tag/rayneo-ios-1.0.7-230) |
 | **1.0.6（218）** | 原厂砸壳、**所有代码签名已移除**；适合作为 [TMIG1 / Strix 1.0.5.5](../../official-addon/tmig1-edition/README.md) 输入 | [版本说明与校验](1.0.6/README.md) · [Release](https://github.com/Turbo1123/Turbo-IO/releases/tag/rayneo-ios-1.0.6-218) |

@@ -8,7 +8,9 @@
 
 原创代码仅供学习、研究与非商业使用，沿用 [PolyForm Noncommercial 1.0.0](LICENSE)，未经授权不得商用或收费分发。除源码及明确列出的依赖，Release 提供原厂砸壳 IPA 作为 iOS 扩展输入，以及下述 **Android 1.0.5 非官方完整插件 APK / 高风险实验固件**。原厂部分版权仍归各自权利人，不因分发修改包而重新许可。**不提供个人密钥、Cookie、账号、签名私钥，亦不提供合并后的 IPA / HAP**；第三方服务由用户自行配置。
 
-**文档更新：2026-11-10** · 日期表示文档整理或所注明的实测记录，不代表当天全量回归。
+**文档更新：2026-11-28** · 日期表示文档整理或所注明的实测记录，不代表当天全量回归。
+
+**2026-11-28 · Strix OS 1.0.7.15 / iOS 1.0.30（523）· T10715-CROWN2** · [固件、原厂 IPA 与 SHA-256](https://github.com/Turbo1123/Turbo-IO/releases/tag/strix-10715-crown2)。迁移自定义菜单和仪表盘卡片，改用新版原厂表冠步长处理，保留官方导航。原厂固件、可重建的自定义固件及原厂去签名 IPA 已公开。[刷写与验收](firmware-research/strix-1.0.7.15/README.md) · [恢复原厂](firmware-research/strix-1.0.7.15/stock/README.md) · [IPA 审计](official-apps/ios/1.0.30/README.md)
 
 **2026-11-10 · 雷鸟 AI iOS 1.0.21（构建 1）与 Strix OS 1.0.6.11** · [下载自定义固件、原厂固件、原厂解密 IPA 和 SHA-256](https://github.com/Turbo1123/Turbo-IO/releases/tag/strix-10611-tmig2-video-r1)。TMIG2-VIDEO-R1 修复眼镜全屏视频握手超时，新增抬头唤醒故障诊断。发布的源码可重建相同 ZIP。17 Pro Max 已核对 R1 的全部 17 个解压文件，视频修复已通过 ARM 离线回放，真机播放待验收。TBV3 独立蓝牙测速仍有已知问题。[刷写、验证和固件源码](firmware-research/strix-1.0.6.11/README.md) · [恢复原厂](firmware-research/strix-1.0.6.11/stock/README.md) · [原厂 IPA 说明](official-apps/ios/1.0.21/README.md)
 
@@ -49,7 +51,7 @@ MCP 在**用户自己的 Server** 上运行，眼镜不运行 MCP、浏览器或
 | 你的目标 | 现在提供什么 | 从这里开始 |
 | --- | --- | --- |
 | **在 Android 使用插件** | 官方 1.0.5（201）宿主已合并 Turbo IO 的完整实验 APK；不用自己合并，服务配置自行填写 | [下载 APK / 配套固件](https://github.com/Turbo1123/Turbo-IO/releases/tag/android-105-guard07-tap1-test01) → [安装与刷机教程](android-addon/docs/INSTALL_AND_FLASH.md) |
-| **研究最新 iOS 和固件** | iOS 1.0.21（1）原厂解密、未签名 IPA；1.0.6.11 原厂 ZIP、R1 自定义 ZIP 与可复现固件源码。刷 R1 需要已集成匹配插件的手机端 | [版本与操作说明](firmware-research/strix-1.0.6.11/README.md) |
+| **研究最新 iOS 和固件** | iOS 1.0.30（523）原厂解密、去签名 IPA，Strix OS 1.0.7.15 原厂 ZIP、CROWN2 自定义 ZIP 与可复现固件源码。CROWN2 需要配套手机插件 | [版本与操作说明](firmware-research/strix-1.0.7.15/README.md) |
 | **在 iPhone 使用插件（V2）** | 自行合并、签名、安装，**不提供合并 IPA**。1.0.7（230）APP107 继承 NAVS3，**TMG2 OTA 已实刷开放**；已有 TMG2 不必重刷，其他版本门禁不能移用 | [1.0.7 适配](official-addon/ios107-edition/README.md) · [刷机教程](official-addon/ios107-edition/OTA.md) · [1.0.6 NAVS3](official-addon/navs3-edition/README.md) |
 | **开发自己的仪表盘 / 小应用** | 自托管 API、Python / MCP、20 个模板、Agent Skill；先在电脑生成卡片或 ZIP 并预览，再接入匹配手机和运行时 | [开发 SDK 教程](docs/DEVELOPER_ECOSYSTEM.md) · [模板](app-gallery/README.md) · [Skill](skills/turboio-developer/SKILL.md) |
 | **只看效果 / 离线学习** | Web UI、模板、SVG 预览与本机测试；不要求设备、服务 Key 或刷机，不等于真机验收 | [Web 预览](#web-显示预览与观察台) · [模板离线入门](docs/DEVELOPER_ECOSYSTEM.md#1-十分钟离线入门) |
@@ -68,6 +70,7 @@ MCP 在**用户自己的 Server** 上运行，眼镜不运行 MCP、浏览器或
 
 | 日期 | 更新 | 公开范围 |
 | --- | --- | --- |
+| 2026-11-28 | [1.0.7.15 · T10715-CROWN2](firmware-research/strix-1.0.7.15/README.md) · [iOS 1.0.30（523）](official-apps/ios/1.0.30/README.md) | 迁移原厂新底座、自定义菜单和卡片，修复表冠跳格，沿用原厂导航。公开原厂固件、去签名 IPA 及可重建的自定义固件。 |
 | 2026-11-10 | [1.0.6.11 · TMIG2-VIDEO-R1](firmware-research/strix-1.0.6.11/README.md) · [iOS 1.0.21（1）](official-apps/ios/1.0.21/README.md) | 迁移新版原厂底座与 OTA，修复全屏视频握手，公开原厂与自定义固件、可复现源码、去签名原厂 IPA。已知 TBV3 测速仍会超时。 |
 | 2026-10-23 | [TVP2 / TAR2 原生清晰投屏](#tvp2-tar2-update) | 540×220点对点、完整画面/局部放大/灰阶；用户在iPhone 17 Pro Max实测反馈通过；公开原样固件、可复现构建、高清传输代码和独立GPLv3接收SDK，不含个人合并IPA/账号/视频 |
 | 2026-10-19 | [原厂 iOS 1.0.7（230）砸壳 · 去签名输入](official-apps/ios/1.0.7/README.md) | 未合并 Turbo IO；95 个代码签名及商店授权元数据移除；附 SHA-256 与审计，支持最新版 APP107 打包器，自行合并签名 |
@@ -373,6 +376,8 @@ ANIM60 是基于相同 Strix OS 1.0.4.12 的**另一份实验 AP**：复用第�
 
 ## iOS 原厂砸壳 IPA 下载
 
+**最新：[1.0.30（523）原厂解密、去签名 IPA](official-apps/ios/1.0.30/README.md)**，配套原厂固件为 Strix OS 1.0.7.15。
+
 **[1.0.6（218）原厂砸壳 · 已去签名](https://github.com/Turbo1123/Turbo-IO/releases/tag/rayneo-ios-1.0.6-218) · [1.0.5（201）历史输入](https://github.com/Turbo1123/Turbo-IO/releases/tag/rayneo-ios-1.0.5-201) · [版本索引与校验](official-apps/ios/README.md)**。
 
 提供的是**原厂应用的砸壳（解密）版本，未合并 Turbo IO 扩展，不是修改功能后的版本**。新增 1.0.6 已移除全部 95 个 Mach-O 的代码签名、签名目录及商店授权元数据，不包含个人 Apple 签名信息。解密、去签名及重归档意味着不是 App Store 原始加密包的逐字节副本。下载不会直接获得 Turbo IO 功能；1.0.6 请按 [TMIG1 教程](official-addon/tmig1-edition/README.md)自行合并、配置并用自己的签名安装，历史输入按对应旧版教程使用。
@@ -417,6 +422,7 @@ ANIM60 是基于相同 Strix OS 1.0.4.12 的**另一份实验 AP**：复用第�
 | 固件 / 运行时 | 主要能力与用途 | 配套要求 |
 | --- | --- | --- |
 | **原厂 Strix OS** | 官方菜单和功能；手机扩展可利用已有文字/字幕等通道，但没有我们的原生新菜单、TCE1图形编辑运行时或TAP1四槽应用 | 普通用户首选。保留官方 App / 固件；原厂有限卡片不等于新仪表盘 SDK |
+| **T10715-CROWN2**（iOS 实验预发布） | 基于 Strix OS 1.0.7.15，迁移自定义仪表盘和两/三排菜单，修复表冠跳格，保留官方导航 | [iOS 1.0.30（523）配套说明](firmware-research/strix-1.0.7.15/README.md)，逐项核对 OTA 与解包结果 |
 | **FOCUS-04 / TFP1**（历史实验版） | 四项同屏菜单、原生番茄；包含音乐/阅读交互等修复。**不包含后来的 TCE1/TAP1 运行时** | [FOCUS-04 iOS 集成版](official-addon/focus-edition/README.md)与该 Release 固定固件；不是 Android GUARD-07 的升级候选 |
 | **TAP1-TEST-01**（当前 Android 实验发行） | 此前 TAP1 有界四槽小应用运行时及仪表盘能力；相对 spacefix-c 仅将菜单标记改为“显示TEST”，不是全新功能重写 | [GUARD-07 APK + 同一 Release 的精确 ZIP](android-addon/docs/INSTALL_AND_FLASH.md)；TCE1/TAP1手机桥必须匹配。不能拿 FOCUS-04 的 iOS 门禁直接刷 |
 | **R3 / TDP1 / TNV1 / ANIM60 / TMU1 / TWR1**（历史研究包） | 分别研究图片、传图、导航、动图、音乐、阅读；各自对应当时源码与验收 | [固件研究索引](firmware-research/strix-1.0.4.12/README.md)。不是需按顺序安装的“补丁”，不建议为了追版本逐个刷 |

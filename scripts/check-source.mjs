@@ -21,6 +21,7 @@ const reviewedScreenshots = new Map([
   ['docs/screenshots/app-tools.png', '8d0ae97490dea2d772196ca529b3a9fb82dc4966d66ad1ab8ea4e5ef1befa2e1'],
   ['docs/screenshots/web-chat.png', '61d132ff1b925e158560b3c11aa27f6403be5d6d8a71c5e6fff547cbbc104423'],
   ['docs/screenshots/web-menu.png', '62d9a269e8119d99b30ae7a6592544f9279d53d552d9a8b08baa0d2eee4af3dd'],
+  ['firmware-research/strix-1.0.7.15/assets/animation-frames.l8', 'f758dd6e3cdf5fc6550238df26e46111e9d45d098b9d95f649626ea58210ee1d'], // Byte-identical synthetic ANIM60 build input.
 ]);
 // Exact upstream Opus generated weight tables. Still scan their text for credentials.
 const reviewedLargeSources = new Map([
