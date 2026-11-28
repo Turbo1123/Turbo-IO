@@ -1,6 +1,6 @@
 # 原厂 Strix OS 1.0.7.15
 
-[下载原厂完整 ZIP](https://github.com/Turbo1123/Turbo-IO/releases/download/strix-10715-crown2/Strix-OS-1.0.7.15-original.zip) · [SHA256SUMS](SHA256SUMS)
+[目录内原厂完整 ZIP](Strix-OS-1.0.7.15-original.zip) · [Release 下载](https://github.com/Turbo1123/Turbo-IO/releases/download/strix-10715-crown2/Strix-OS-1.0.7.15-original.zip) · [SHA256SUMS](SHA256SUMS)
 
 此文件为官方 OTA 取得的原始归档，保留原始字节。解压得到一份 `OtaFileInfo.json` 和 19 个载荷。AP 为 9,193,116 字节。原厂与 CROWN2 对外均显示 1.0.7.15，请按文件名和 SHA-256 区分。
 
